@@ -22,3 +22,7 @@ def doStuff(actuallyDoIt=True):
 
 ### Casing
 Use CamelCase for class names and mixedCase for function/variable names.
+
+### Separate functions/classes with a single space
+PEP-8 suggests two blank lines between top-level classes and functions.
+We don't believe this is necessary and is inconsistent with non-top-level classes/functions.
