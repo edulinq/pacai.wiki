@@ -45,3 +45,19 @@ def func1():
 def func2():
     pass
 ```
+
+### Indent continuation lines by two levels
+If you have to break a line, indent the continuation lines by two levels.
+Don't try to align columns.
+
+Good:
+```
+print("Python", ("Hello",
+        "World"))
+```
+
+Bad:
+```
+print("Python", ("Hello",
+      "World"))
+```
